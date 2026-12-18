@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kfileshare\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-20 00:52+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -405,20 +405,20 @@ msgid ""
 "Could not find a valid systemd service file for the Samba file sharing "
 "service."
 msgstr ""
-"Neizdevās atrast derīgu „systemd“ servisa datni „Samba“ datņu koplietošanas "
-"servisam."
+"Neizdevās atrast derīgu „systemd“ pakalpojuma datni „Samba“ datņu "
+"koplietošanas pakalpojumam."
 
 #: samba/filepropertiesplugin/kauth/authhelper.cpp:225
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not start the <command>%1</command> systemd service: %2"
-msgstr "Neizdevās palaist „<command>%1</command>“ „systemd“ servisu: %2"
+msgstr "Neizdevās palaist „<command>%1</command>“ „systemd“ pakalpojumu: %2"
 
 #: samba/filepropertiesplugin/kauth/authhelper.cpp:253
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not enable the <command>%1</command> systemd service: %2"
-msgstr "Neizdevās ieslēgt „<command>%1</command>“ „systemd“ servisu: %2"
+msgstr "Neizdevās ieslēgt „<command>%1</command>“ „systemd“ pakalpojumu: %2"
 
 #: samba/filepropertiesplugin/permissionshelper.cpp:95
 #, kde-format
@@ -647,7 +647,7 @@ msgid ""
 "before folders can be shared."
 msgstr ""
 "Pirms mapes koplietošanas ir jāinstalē „<application>Samba</application>“ "
-"datņu koplietošanas serviss."
+"datņu koplietošanas pakalpojums."
 
 #: samba/filepropertiesplugin/qml/InstallPage.qml:34
 msgctxt "@button"
@@ -670,7 +670,7 @@ msgid ""
 "If you haven't disabled it manually, consider reporting a bug to your "
 "distribution."
 msgstr ""
-"Pārliecinieties, ka „Samba“ serviss ir ieslēgts un palaists.\n"
+"Pārliecinieties, ka „Samba“ pakalpojums ir ieslēgts un palaists.\n"
 "Ja neesat to izslēdzis manuāli, apsveriet iespēju ziņot par kļūdu savas "
 "distribūcijas izstrādātājiem."
 
@@ -700,12 +700,12 @@ msgid ""
 "and started before folders can be shared."
 msgstr ""
 "Lai mapes varētu koplietot, ir jāieslēdz un jāpalaiž „<application>Samba</"
-"application>“ datņu koplietošanas serviss."
+"application>“ datņu koplietošanas pakalpojums."
 
 #: samba/filepropertiesplugin/qml/ServicePage.qml:59
 msgctxt "@button"
 msgid "Enable the Samba Service"
-msgstr "Ieslēgt „Samba“ servisu"
+msgstr "Ieslēgt „Samba“ pakalpojumu"
 
 #. i18n markup
 #: samba/filepropertiesplugin/qml/UserPage.qml:58
@@ -869,8 +869,8 @@ msgid ""
 "Could not enable the Samba service:<nl/>%1<nl/><nl/>Ensure the Samba file "
 "sharing service is installed and enabled."
 msgstr ""
-"Neizdevās ieslēgt „Samba“ servisu:<nl/>%1<nl/><nl/>Pārliecinieties, ka "
-"„Samba“ datņu koplietošanas serviss ir instalēts un ieslēgts."
+"Neizdevās ieslēgt „Samba“ pakalpojumu:<nl/>%1<nl/><nl/>Pārliecinieties, ka "
+"„Samba“ datņu koplietošanas pakalpojums ir instalēts un ieslēgts."
 
 #: samba/filepropertiesplugin/servicehelper.cpp:223
 #, kde-kuit-format
@@ -879,8 +879,8 @@ msgid ""
 "Could not start the Samba service:<nl/>%1<nl/><nl/>Ensure the Samba file "
 "sharing service is installed and enabled."
 msgstr ""
-"Neizdevās palaist „Samba“ servisu:<nl/>%1<nl/><nl/>Pārliecinieties, ka "
-"„Samba“ datņu koplietošanas serviss ir instalēts un ieslēgts."
+"Neizdevās palaist „Samba“ pakalpojumu:<nl/>%1<nl/><nl/>Pārliecinieties, ka "
+"„Samba“ datņu koplietošanas pakalpojums ir instalēts un ieslēgts."
 
 #: samba/filepropertiesplugin/servicehelper.cpp:245
 #, kde-kuit-format
@@ -890,9 +890,9 @@ msgid ""
 "should be reported to %1 on <link url='%2'>their bug reporting website.</"
 "link>"
 msgstr ""
-"Nav atrasts neviens „Samba“ koplietošanas serviss. Šī ir pakotņu veidošanas "
-"problēma, par kuru ir jāziņo „%1“, apmeklējot <link url='%2'>viņu kļūdu "
-"ziņošanas vietni.</link>"
+"Nav atrasts neviens „Samba“ koplietošanas pakalpojums. Šī ir pakotņu "
+"veidošanas problēma, par kuru ir jāziņo „%1“, apmeklējot <link url='%2'>viņu "
+"kļūdu ziņošanas vietni.</link>"
 
 #: samba/filepropertiesplugin/servicehelper.cpp:327
 #, kde-kuit-format
@@ -902,7 +902,7 @@ msgid ""
 "Samba file sharing service is installed and enabled."
 msgstr ""
 "Iestājās noildze, gaidot „<command>%1</command>“ palaišanu.<nl/><nl/"
-">Pārliecinieties, ka „Samba“ datņu koplietošanas serviss ir instalēts un "
+">Pārliecinieties, ka „Samba“ datņu koplietošanas pakalpojums ir instalēts un "
 "ieslēgts."
 
 #: samba/filepropertiesplugin/usermanager.cpp:96
